@@ -11,7 +11,7 @@ class Renderer:
 
         pygame.init()
 
-        self.screen = pygame.display.set_mode((520, 309))
+        self.screen = pygame.display.set_mode((480, 320))
         pygame.display.set_caption("Robot Face")
 
         self.assets = AssetManager()
