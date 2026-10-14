@@ -1,4 +1,9 @@
 # Expressões combinadas do robô
+#"eye"
+#"eyebrow"
+#"mouth"
+
+
 
 
 NORMAL = (
@@ -29,11 +34,7 @@ SAD = (
 )
 
 
-SCARED = (
-    "scary",
-    "serious",
-    "scary"
-)
+
 
 
 ANGRY = (

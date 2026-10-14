@@ -8,7 +8,6 @@ from expressions import (
     HAPPY,
     HAPPY_BLINK,
     SAD,
-    SCARED,
     ANGRY
 )
 
@@ -71,15 +70,6 @@ while running:
                 animator.stop_sleep()
 
                 renderer.state.set_face(*SAD)
-
-
-            # Assustado
-            elif event.key == pygame.K_a:
-
-                animator.stop_sleep()
-
-                renderer.state.set_face(*SCARED)
-
 
             # Bravo
             elif event.key == pygame.K_b:
