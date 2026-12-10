@@ -67,15 +67,15 @@ class KokoroService:
 
         self.worker.start()
 
- 
     def _generate_and_play(self, text):
 
         try:
             audio_file = self.tts.synthesize(text)
 
-            # Recupera os intervalos de silêncio identificados
-            # durante a geração do áudio.
+            # Recupera os intervalos identificados durante
+            # a geração do áudio.
             silence_intervals = self.tts.silence_intervals
+            emotion_intervals = self.tts.emotion_intervals
 
             with self.lock:
 
@@ -93,10 +93,11 @@ class KokoroService:
                 self.emit("stopped")
                 return
 
-            # Envia os intervalos para o processo da face.
+            # Envia os intervalos de silêncio e emoção para a face.
             self.emit(
                 "playback_started",
-                silence_intervals=silence_intervals
+                silence_intervals=silence_intervals,
+                emotion_intervals=emotion_intervals
             )
 
             while True:
@@ -134,7 +135,6 @@ class KokoroService:
                 "error",
                 message=str(error)
             )
-
 
     def pause(self):
 
@@ -216,7 +216,7 @@ class KokoroService:
             self.status()
 
         elif command == "shutdown":
-            #self.stop()
+            # self.stop()
             return False
 
         else:

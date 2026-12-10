@@ -36,6 +36,19 @@ KOKORO_PYTHON = (
 )
 
 
+# ==========================================================
+# EXPRESSÕES ASSOCIADAS ÀS EMOÇÕES DO KOKORO
+# ==========================================================
+
+SPEECH_EXPRESSIONS = {
+    "neutra": ("normal", NORMAL),
+    "alegre": ("happy", HAPPY),
+    "triste": ("sad", SAD),
+    "surpresa": ("happy", HAPPY),
+    "curiosa": ("normal", NORMAL),
+}
+
+
 class FaceNode(Node):
 
     def __init__(self):
@@ -50,6 +63,7 @@ class FaceNode(Node):
         self.animator = Animator(self.renderer.state)
 
         self.current_expression = "normal"
+        self.last_speech_expression = None
 
         # ==================================================
         # COMUNICAÇÃO ROS 2
@@ -307,6 +321,8 @@ class FaceNode(Node):
         if expression == "sleep":
 
             self.animator.stop_talking()
+            self.last_speech_expression = None
+
             self.animator.start_sleep()
 
             self.current_expression = "sleep"
@@ -316,6 +332,7 @@ class FaceNode(Node):
             self.animator.stop_sleep()
             self.renderer.state.set_face(*NORMAL)
 
+            self.last_speech_expression = None
             self.current_expression = "normal"
 
         elif expression in expressions:
@@ -326,6 +343,7 @@ class FaceNode(Node):
                 *expressions[expression]
             )
 
+            self.last_speech_expression = None
             self.current_expression = expression
 
         else:
@@ -340,6 +358,59 @@ class FaceNode(Node):
         self.publish_status(
             "expression_changed"
         )
+
+    # ======================================================
+    # ATUALIZAR EXPRESSÃO DURANTE A FALA
+    # ======================================================
+
+    def update_speech_expression(self):
+
+        if not self.animator.emotion_intervals:
+            return
+
+        elapsed = self.animator.get_talk_elapsed()
+
+        active_emotion = None
+
+        for start, end, emotion in self.animator.emotion_intervals:
+
+            if start <= elapsed < end:
+
+                active_emotion = emotion
+                break
+
+        # Se não houver emoção ativa, preserva a expressão atual.
+        # Isso evita mudanças durante pausas entre parágrafos.
+
+        if active_emotion is None:
+            return
+
+        if active_emotion not in SPEECH_EXPRESSIONS:
+            return
+
+        if active_emotion == self.last_speech_expression:
+            return
+
+        expression_name, expression = SPEECH_EXPRESSIONS[
+            active_emotion
+        ]
+
+        self.renderer.state.set_face(*expression)
+
+        self.current_expression = expression_name
+        self.last_speech_expression = active_emotion
+
+    # ======================================================
+    # RESTAURAR EXPRESSÃO NORMAL
+    # ======================================================
+
+    def reset_speech_expression(self):
+
+        self.last_speech_expression = None
+
+        self.renderer.state.set_face(*NORMAL)
+
+        self.current_expression = "normal"
 
     # ======================================================
     # PROCESSAR EVENTOS DO KOKORO
@@ -376,8 +447,11 @@ class FaceNode(Node):
             elif event_name == "playback_started":
 
                 self.animator.start_talking(
-                    event.get("silence_intervals", [])
+                    event.get("silence_intervals", []),
+                    event.get("emotion_intervals", [])
                 )
+
+                self.last_speech_expression = None
 
             # ----------------------------------------------
             # ÁUDIO PAUSADO
@@ -402,6 +476,7 @@ class FaceNode(Node):
             elif event_name in ("finished", "stopped"):
 
                 self.animator.stop_talking()
+                self.reset_speech_expression()
 
             # ----------------------------------------------
             # ERRO
@@ -410,6 +485,7 @@ class FaceNode(Node):
             elif event_name == "error":
 
                 self.animator.stop_talking()
+                self.reset_speech_expression()
 
                 self.get_logger().error(
                     event.get("message", "Erro no Kokoro.")
@@ -424,6 +500,7 @@ class FaceNode(Node):
                 self.service_ready = False
 
                 self.animator.stop_talking()
+                self.reset_speech_expression()
 
                 self.get_logger().warning(
                     "O processo do Kokoro foi encerrado."
@@ -532,10 +609,16 @@ def main(args=None):
             node.process_service_events()
 
             # ----------------------------------------------
-            # ANIMAÇÃO E RENDERIZAÇÃO
+            # EXPRESSÕES E ANIMAÇÃO
             # ----------------------------------------------
 
+            node.update_speech_expression()
+
             node.animator.update()
+
+            # ----------------------------------------------
+            # RENDERIZAÇÃO
+            # ----------------------------------------------
 
             node.renderer.draw()
 

@@ -32,6 +32,10 @@ class KokoroTTS:
         # Cada intervalo contém (início, fim), em segundos.
         self.silence_intervals = []
 
+        # Intervalos de emoção no áudio.
+        # Cada intervalo contém (início, fim, emoção).
+        self.emotion_intervals = []
+
         print("Kokoro inicializado!")
 
     # ==================================================
@@ -224,6 +228,7 @@ class KokoroTTS:
         audio_parts = []
 
         self.silence_intervals = []
+        self.emotion_intervals = []
 
         cursor_samples = 0
 
@@ -279,6 +284,9 @@ class KokoroTTS:
 
             if audio.size > 0:
 
+                # Início do trecho no áudio completo.
+                segment_start = cursor_samples / SAMPLE_RATE
+
                 audio_parts.append(audio)
 
                 # Ajusta os intervalos para o tempo global do WAV.
@@ -292,6 +300,16 @@ class KokoroTTS:
                     ))
 
                 cursor_samples += len(audio)
+
+                # Final do trecho no áudio completo.
+                segment_end = cursor_samples / SAMPLE_RATE
+
+                # Registra o intervalo e a emoção correspondente.
+                self.emotion_intervals.append((
+                    segment_start,
+                    segment_end,
+                    profile
+                ))
 
         if not audio_parts:
             raise RuntimeError(
@@ -320,6 +338,15 @@ class KokoroTTS:
         print(
             f"\nTotal de pausas: {len(self.silence_intervals)}"
         )
+
+        print("\nIntervalos de emoção:")
+
+        for start, end, emotion in self.emotion_intervals:
+
+            print(
+                f"  {start:.2f}s até {end:.2f}s "
+                f"-> {emotion}"
+            )
 
         return output_file
 
