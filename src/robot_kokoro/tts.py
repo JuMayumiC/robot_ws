@@ -28,7 +28,15 @@ class KokoroTTS:
 
         self.pipeline = KPipeline(lang_code=LANG_CODE)
 
+        # Intervalos de silêncio no áudio.
+        # Cada intervalo contém (início, fim), em segundos.
+        self.silence_intervals = []
+
         print("Kokoro inicializado!")
+
+    # ==================================================
+    # TEXTO E EMOÇÕES
+    # ==================================================
 
     def _parse_text(self, text):
 
@@ -49,13 +57,12 @@ class KokoroTTS:
             if not part:
                 continue
 
-            # Novo parágrafo: reinicia o perfil emocional
             if re.fullmatch(r"\n\s*\n+", part):
+
                 current_profile = "neutra"
                 paragraph_start = True
                 continue
 
-            # Identifica uma marcação emocional
             emotion_match = re.fullmatch(
                 r"\[(neutra|alegre|triste|surpresa|curiosa)\]",
                 part,
@@ -63,11 +70,15 @@ class KokoroTTS:
             )
 
             if emotion_match:
+
                 current_profile = emotion_match.group(1).lower()
                 continue
 
-            # Remove quebras de linha simples
-            segment_text = re.sub(r"\s*\n\s*", " ", part).strip()
+            segment_text = re.sub(
+                r"\s*\n\s*",
+                " ",
+                part
+            ).strip()
 
             if segment_text:
 
@@ -81,7 +92,42 @@ class KokoroTTS:
 
         return segments
 
-    def _generate_audio(self, text, profile):
+    # ==================================================
+    # PAUSAS DE PONTUAÇÃO
+    # ==================================================
+
+    def _get_punctuation_pause(self, graphemes):
+
+        text = str(graphemes).strip()
+
+        # Reticências
+        if re.search(r"(?:\.{3}|…)[\"'”’)]*$", text):
+            return 0.65
+
+        # Vírgula
+        if re.search(r",[\"'”’)]*$", text):
+            return 0.20
+
+        # Ponto e vírgula ou dois-pontos
+        if re.search(r"[;:][\"'”’)]*$", text):
+            return 0.30
+
+        # Final de frase
+        if re.search(r"[.!?]+[\"'”’)]*$", text):
+            return 0.45
+
+        return 0.0
+
+    # ==================================================
+    # GERAÇÃO DE ÁUDIO
+    # ==================================================
+
+    def _generate_audio(
+        self,
+        text,
+        profile,
+        final_pause=True
+    ):
 
         speed = VOICE_PROFILES.get(
             profile,
@@ -95,17 +141,68 @@ class KokoroTTS:
             split_pattern=SPLIT_PATTERN,
         )
 
-        audio_segments = []
+        # Materializa os trechos para saber qual é o último.
+        generated_chunks = list(generator)
 
-        for graphemes, phonemes, audio in generator:
+        audio_parts = []
+        silence_intervals = []
 
-            audio = audio.detach().cpu().numpy()
-            audio_segments.append(audio.reshape(-1))
+        cursor_samples = 0
 
-        if not audio_segments:
-            return np.array([], dtype=np.float32)
+        for index, (graphemes, phonemes, audio) in enumerate(
+            generated_chunks
+        ):
 
-        return np.concatenate(audio_segments)
+            audio = audio.detach().cpu().numpy().reshape(-1)
+
+            if audio.size == 0:
+                continue
+
+            audio_parts.append(audio)
+            cursor_samples += len(audio)
+
+            pause_duration = self._get_punctuation_pause(
+                graphemes
+            )
+
+            is_last_chunk = (
+                index == len(generated_chunks) - 1
+            )
+
+            if is_last_chunk and not final_pause:
+                pause_duration = 0.0
+
+            if pause_duration > 0:
+
+                silence_samples = int(
+                    SAMPLE_RATE * pause_duration
+                )
+
+                start = cursor_samples / SAMPLE_RATE
+
+                silence = np.zeros(
+                    silence_samples,
+                    dtype=np.float32
+                )
+
+                audio_parts.append(silence)
+
+                cursor_samples += silence_samples
+
+                end = cursor_samples / SAMPLE_RATE
+
+                silence_intervals.append((start, end))
+
+        if not audio_parts:
+            return np.array([], dtype=np.float32), []
+
+        audio_complete = np.concatenate(audio_parts)
+
+        return audio_complete, silence_intervals
+
+    # ==================================================
+    # SÍNTESE COMPLETA
+    # ==================================================
 
     def synthesize(self, text, output_file=AUDIO_FILE):
 
@@ -115,7 +212,9 @@ class KokoroTTS:
         segments = self._parse_text(text)
 
         if not segments:
-            raise ValueError("Nenhum trecho válido foi encontrado.")
+            raise ValueError(
+                "Nenhum trecho válido foi encontrado."
+            )
 
         output_file = Path(output_file)
         output_file.parent.mkdir(parents=True, exist_ok=True)
@@ -124,33 +223,83 @@ class KokoroTTS:
 
         audio_parts = []
 
-        silence = np.zeros(
-            int(SAMPLE_RATE * PARAGRAPH_SILENCE),
-            dtype=np.float32
-        )
+        self.silence_intervals = []
 
-        for index, (segment, profile, paragraph_start) in enumerate(segments):
+        cursor_samples = 0
+
+        for index, (segment, profile, paragraph_start) in enumerate(
+            segments
+        ):
 
             print(
                 f"Trecho {index + 1}: "
                 f"[{profile}] {segment}"
             )
 
-            # Insere pausa somente entre parágrafos
+            # Pausa entre parágrafos
             if paragraph_start and audio_parts:
+
+                silence_samples = int(
+                    SAMPLE_RATE * PARAGRAPH_SILENCE
+                )
+
+                start = cursor_samples / SAMPLE_RATE
+
+                silence = np.zeros(
+                    silence_samples,
+                    dtype=np.float32
+                )
+
                 audio_parts.append(silence)
 
-            audio = self._generate_audio(segment, profile)
+                cursor_samples += silence_samples
+
+                end = cursor_samples / SAMPLE_RATE
+
+                self.silence_intervals.append((start, end))
+
+            # Verifica se o próximo trecho começa outro parágrafo.
+            next_is_paragraph = (
+                index + 1 < len(segments)
+                and segments[index + 1][2]
+            )
+
+            # A pausa entre parágrafos substitui a pausa
+            # de pontuação do último trecho deste parágrafo.
+            final_pause = (
+                index + 1 < len(segments)
+                and not next_is_paragraph
+            )
+
+            audio, local_silences = self._generate_audio(
+                segment,
+                profile,
+                final_pause=final_pause
+            )
 
             if audio.size > 0:
+
                 audio_parts.append(audio)
 
+                # Ajusta os intervalos para o tempo global do WAV.
+                offset = cursor_samples / SAMPLE_RATE
+
+                for start, end in local_silences:
+
+                    self.silence_intervals.append((
+                        offset + start,
+                        offset + end
+                    ))
+
+                cursor_samples += len(audio)
+
         if not audio_parts:
-            raise RuntimeError("O Kokoro não gerou nenhum áudio.")
+            raise RuntimeError(
+                "O Kokoro não gerou nenhum áudio."
+            )
 
         audio_complete = np.concatenate(audio_parts)
 
-        # Salva o arquivo WAV
         sf.write(
             output_file,
             audio_complete,
@@ -159,13 +308,32 @@ class KokoroTTS:
 
         print(f"\nÁudio salvo em: {output_file}")
 
+        print("\nPausas identificadas:")
+
+        for start, end in self.silence_intervals:
+
+            print(
+                f"  {start:.2f}s até {end:.2f}s "
+                f"({end - start:.2f}s)"
+            )
+
+        print(
+            f"\nTotal de pausas: {len(self.silence_intervals)}"
+        )
+
         return output_file
 
+    # ==================================================
+    # FALA DIRETA
+    # ==================================================
+
     def speak(self, text):
+
         try:
             from .player import play_audio
         except ImportError:
             from player import play_audio
 
         audio_file = self.synthesize(text)
+
         play_audio(audio_file)
