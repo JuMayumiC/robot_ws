@@ -26,6 +26,16 @@ class Animator:
 
         self.viseme_index = 0
 
+        # Intervalos de silêncio recebidos do Kokoro.
+        self.silence_intervals = []
+
+        # Referência temporal do início da reprodução.
+        self.talk_start_time = 0
+
+        # Controle de pausa.
+        self.talk_paused = False
+        self.pause_start_time = 0
+
         # ==================================================
         # SONO
         # ==================================================
@@ -98,7 +108,7 @@ class Animator:
     # FALA
     # ==================================================
 
-    def start_talking(self):
+    def start_talking(self, silence_intervals=None):
 
         if self.mode == "sleep":
             return
@@ -107,20 +117,63 @@ class Animator:
 
         self.viseme_index = 0
 
+        self.talk_start_time = pygame.time.get_ticks()
+
+        self.talk_timer = self.talk_start_time
+
+        self.talk_paused = False
+
+        self.pause_start_time = 0
+
+        self.silence_intervals = []
+
+        if silence_intervals:
+
+            self.silence_intervals = sorted(
+                [
+                    (float(start), float(end))
+                    for start, end in silence_intervals
+                ],
+                key=lambda interval: interval[0]
+            )
+
     def pause_talking(self):
 
+        if not self.talking or self.talk_paused:
+            return
+
         self.talking = False
+
+        self.talk_paused = True
+
+        self.pause_start_time = pygame.time.get_ticks()
 
     def resume_talking(self):
 
         if self.mode == "sleep":
             return
 
+        if self.talk_paused:
+
+            now = pygame.time.get_ticks()
+
+            paused_duration = now - self.pause_start_time
+
+            self.talk_start_time += paused_duration
+
+            self.talk_timer += paused_duration
+
+        self.talk_paused = False
+
         self.talking = True
 
     def stop_talking(self):
 
         self.talking = False
+
+        self.talk_paused = False
+
+        self.silence_intervals = []
 
         self.state.stop_talking()
 
@@ -153,6 +206,27 @@ class Animator:
 
         now = pygame.time.get_ticks()
 
+        # Tempo transcorrido desde o início do áudio.
+        elapsed = (
+            now - self.talk_start_time
+        ) / 1000.0
+
+        # Verifica se o áudio está em um intervalo de silêncio.
+        in_silence = any(
+            start <= elapsed < end
+            for start, end in self.silence_intervals
+        )
+
+        if in_silence:
+
+            # Mantém a boca na expressão neutra.
+            self.state.set_current_mouth(
+                self.state.mouth
+            )
+
+            return
+
+        # Fora dos silêncios, anima a boca normalmente.
         if now - self.talk_timer >= self.talk_speed:
 
             sequence = [
@@ -187,10 +261,10 @@ class Animator:
 
         now = pygame.time.get_ticks()
 
-        # Mantém os olhos fechados
+        # Mantém os olhos fechados.
         self.state.set_current_eye("sleepy")
 
-        # Respiração da boca (O -> O -> U -> U)
+        # Respiração da boca (O -> O -> U -> U).
         if now - self.sleep_timer >= self.sleep_speed:
 
             sequence = [
@@ -211,7 +285,7 @@ class Animator:
 
             self.sleep_timer = now
 
-        # Movimento suave das sobrancelhas
+        # Movimento suave das sobrancelhas.
         self.update_eyebrows()
 
     # ==================================================

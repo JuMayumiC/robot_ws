@@ -1,0 +1,88 @@
+[0.000000] (-) TimerEvent: {}
+[0.000347] (robot_face) JobQueued: {'identifier': 'robot_face', 'dependencies': OrderedDict()}
+[0.000886] (robot_face) JobStarted: {'identifier': 'robot_face'}
+[0.099760] (-) TimerEvent: {}
+[0.200213] (-) TimerEvent: {}
+[0.300623] (-) TimerEvent: {}
+[0.401008] (-) TimerEvent: {}
+[0.501446] (-) TimerEvent: {}
+[0.601832] (-) TimerEvent: {}
+[0.702198] (-) TimerEvent: {}
+[0.802599] (-) TimerEvent: {}
+[0.903085] (-) TimerEvent: {}
+[1.003590] (-) TimerEvent: {}
+[1.104296] (-) TimerEvent: {}
+[1.204793] (-) TimerEvent: {}
+[1.305430] (-) TimerEvent: {}
+[1.406062] (-) TimerEvent: {}
+[1.506579] (-) TimerEvent: {}
+[1.607551] (-) TimerEvent: {}
+[1.708532] (-) TimerEvent: {}
+[1.809029] (-) TimerEvent: {}
+[1.910107] (-) TimerEvent: {}
+[2.010699] (-) TimerEvent: {}
+[2.111234] (-) TimerEvent: {}
+[2.212300] (-) TimerEvent: {}
+[2.312917] (-) TimerEvent: {}
+[2.413430] (-) TimerEvent: {}
+[2.513953] (-) TimerEvent: {}
+[2.614427] (-) TimerEvent: {}
+[2.714888] (-) TimerEvent: {}
+[2.815340] (-) TimerEvent: {}
+[2.915778] (-) TimerEvent: {}
+[3.016245] (-) TimerEvent: {}
+[3.116695] (-) TimerEvent: {}
+[3.217163] (-) TimerEvent: {}
+[3.317605] (-) TimerEvent: {}
+[3.418203] (-) TimerEvent: {}
+[3.518639] (-) TimerEvent: {}
+[3.619168] (-) TimerEvent: {}
+[3.719623] (-) TimerEvent: {}
+[3.820143] (-) TimerEvent: {}
+[3.920584] (-) TimerEvent: {}
+[4.021014] (-) TimerEvent: {}
+[4.121457] (-) TimerEvent: {}
+[4.221880] (-) TimerEvent: {}
+[4.322347] (-) TimerEvent: {}
+[4.422821] (-) TimerEvent: {}
+[4.523289] (-) TimerEvent: {}
+[4.623755] (-) TimerEvent: {}
+[4.724177] (-) TimerEvent: {}
+[4.824605] (-) TimerEvent: {}
+[4.925036] (-) TimerEvent: {}
+[5.025449] (-) TimerEvent: {}
+[5.090882] (robot_face) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/mayumi/robot_ws/build/robot_face/build', '--no-deps', 'symlink_data', '--force'], 'cwd': '/home/mayumi/robot_ws/build/robot_face', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'mayumi', 'XDG_SESSION_TYPE': 'wayland', 'PTYXIS_VERSION': '50.1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/mayumi', 'OLDPWD': '/home/mayumi/robot_ws', 'DESKTOP_SESSION': 'ubuntu', 'IM_CONFIG_ENTRY': 'profile', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '3273', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '3334', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1002/bus,guid=c76b10aad5c10327ebb170496b1a7df8', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '5512', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/mayumi/robot_ws/install', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'mayumi', 'MANAGERPIDFDID': '8556', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1002.slice/user@1002.service/session.slice/dbus.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'mayumi', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FLATPAK_TTY_PROGRESS': '1', 'PATH': '/opt/ros/lyrical/bin:/home/mayumi/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'INVOCATION_ID': '0e23f86d6e6548c6be417b8fd00c68a3', 'XDG_MENU_PREFIX': 'gnome-', 'PTYXIS_PROFILE': 'b9aa8f2d07d710b09d955e3d6a68012c', 'GNOME_SETUP_DISPLAY': 'unix:/tmp/.X11-unix/X1', 'XDG_RUNTIME_DIR': '/run/user/1002', 'DISPLAY': ':0', 'LANG': 'pt_BR.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1002/.mutter-Xwaylandauth.2NLQZ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'SSH_AUTH_SOCK': '/run/user/1002/gcr/ssh', 'AMENT_PREFIX_PATH': '/home/mayumi/robot_ws/install/robot_face:/opt/ros/lyrical', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1002/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/mayumi/robot_ws/build/robot_face', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1002/bus,guid=c76b10aad5c10327ebb170496b1a7df8', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_SESSION_EXTRA_DEVICE_ACCESS': 'render:accel', 'PYTHONPATH': '/home/mayumi/robot_ws/build/robot_face/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages:/home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages:/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'COLCON': '1', 'QT_IM_MODULES': 'wayland;ibus', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '8400', 'CMAKE_PREFIX_PATH': '/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor'}), 'shell': False}
+[5.125604] (-) TimerEvent: {}
+[5.226032] (-) TimerEvent: {}
+[5.326474] (-) TimerEvent: {}
+[5.426848] (-) TimerEvent: {}
+[5.527265] (-) TimerEvent: {}
+[5.597550] (robot_face) StdoutLine: {'line': b'running develop\n'}
+[5.627398] (-) TimerEvent: {}
+[5.727833] (-) TimerEvent: {}
+[5.828404] (-) TimerEvent: {}
+[5.867179] (robot_face) StdoutLine: {'line': b'running egg_info\n'}
+[5.893209] (robot_face) StdoutLine: {'line': b'writing robot_face.egg-info/PKG-INFO\n'}
+[5.893978] (robot_face) StdoutLine: {'line': b'writing dependency_links to robot_face.egg-info/dependency_links.txt\n'}
+[5.894411] (robot_face) StdoutLine: {'line': b'writing entry points to robot_face.egg-info/entry_points.txt\n'}
+[5.894750] (robot_face) StdoutLine: {'line': b'writing requirements to robot_face.egg-info/requires.txt\n'}
+[5.895099] (robot_face) StdoutLine: {'line': b'writing top-level names to robot_face.egg-info/top_level.txt\n'}
+[5.928536] (-) TimerEvent: {}
+[5.953506] (robot_face) StdoutLine: {'line': b"reading manifest file 'robot_face.egg-info/SOURCES.txt'\n"}
+[5.955886] (robot_face) StdoutLine: {'line': b"writing manifest file 'robot_face.egg-info/SOURCES.txt'\n"}
+[5.981964] (robot_face) StdoutLine: {'line': b'running build_ext\n'}
+[6.028704] (-) TimerEvent: {}
+[6.112842] (robot_face) StdoutLine: {'line': b'Creating /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot-face.egg-link (link to .)\n'}
+[6.114814] (robot_face) StdoutLine: {'line': b'Installing face_node script to /home/mayumi/robot_ws/install/robot_face/lib/robot_face\n'}
+[6.115507] (robot_face) StdoutLine: {'line': b'\n'}
+[6.115821] (robot_face) StdoutLine: {'line': b'Installed /home/mayumi/robot_ws/build/robot_face\n'}
+[6.116285] (robot_face) StdoutLine: {'line': b'running symlink_data\n'}
+[6.116632] (robot_face) StdoutLine: {'line': b'symbolically linking /home/mayumi/robot_ws/build/robot_face/resource/robot_face -> /home/mayumi/robot_ws/install/robot_face/share/ament_index/resource_index/packages\n'}
+[6.116977] (robot_face) StdoutLine: {'line': b'symbolically linking /home/mayumi/robot_ws/build/robot_face/package.xml -> /home/mayumi/robot_ws/install/robot_face/share/robot_face\n'}
+[6.128866] (-) TimerEvent: {}
+[6.189171] (robot_face) CommandEnded: {'returncode': 0}
+[6.229043] (-) TimerEvent: {}
+[6.329557] (-) TimerEvent: {}
+[6.430017] (-) TimerEvent: {}
+[6.463797] (robot_face) JobEnded: {'identifier': 'robot_face', 'rc': 0}
+[6.466092] (-) EventReactorShutdown: {}

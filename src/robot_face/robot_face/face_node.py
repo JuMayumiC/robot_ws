@@ -375,7 +375,9 @@ class FaceNode(Node):
 
             elif event_name == "playback_started":
 
-                self.animator.start_talking()
+                self.animator.start_talking(
+                    event.get("silence_intervals", [])
+                )
 
             # ----------------------------------------------
             # ÁUDIO PAUSADO

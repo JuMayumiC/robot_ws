@@ -24,6 +24,13 @@ robot_face/test_assets.py
 robot_face/test_manager.py
 robot_face/test_renderer.py
 robot_face/test_renderer_rasp.py
+robot_face.egg-info/PKG-INFO
+robot_face.egg-info/SOURCES.txt
+robot_face.egg-info/dependency_links.txt
+robot_face.egg-info/entry_points.txt
+robot_face.egg-info/not-zip-safe
+robot_face.egg-info/requires.txt
+robot_face.egg-info/top_level.txt
 robot_face/assets/eyebrows/left/angry.png
 robot_face/assets/eyebrows/left/normal.png
 robot_face/assets/eyebrows/left/sad.png
@@ -57,8 +64,3 @@ robot_face/assets/mouth/visemes/I.png
 robot_face/assets/mouth/visemes/O.png
 robot_face/assets/mouth/visemes/U.png
 robot_face/config/expressions.yaml
-test/test_copyright.py
-test/test_flake8.py
-test/test_mypy.py
-test/test_pep257.py
-test/test_xmllint.py
