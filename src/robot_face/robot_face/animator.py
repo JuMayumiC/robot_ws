@@ -1,3 +1,4 @@
+
 import pygame
 import random
 
@@ -61,7 +62,6 @@ class Animator:
 
         self.max_animation = 2
 
-
     # ==================================================
     # MODOS
     # ==================================================
@@ -82,7 +82,6 @@ class Animator:
 
         self.sleep_timer = pygame.time.get_ticks()
 
-
     def stop_sleep(self):
 
         self.mode = "normal"
@@ -94,7 +93,6 @@ class Animator:
         self.state.reset_eyebrow_pose()
 
         self.state.reset_eyebrow_animation()
-
 
     # ==================================================
     # FALA
@@ -109,13 +107,22 @@ class Animator:
 
         self.viseme_index = 0
 
+    def pause_talking(self):
+
+        self.talking = False
+
+    def resume_talking(self):
+
+        if self.mode == "sleep":
+            return
+
+        self.talking = True
 
     def stop_talking(self):
 
         self.talking = False
 
         self.state.stop_talking()
-
 
     # ==================================================
     # UPDATE
@@ -129,13 +136,11 @@ class Animator:
 
             return
 
-
         self.update_talking()
 
         self.update_blink()
 
         self.update_eyebrows()
-
 
     # ==================================================
     # BOCA (FALA)
@@ -209,7 +214,6 @@ class Animator:
         # Movimento suave das sobrancelhas
         self.update_eyebrows()
 
-
     # ==================================================
     # PISCADA
     # ==================================================
@@ -229,7 +233,6 @@ class Animator:
 
             self.blink_timer = now
 
-
         elif self.blinking:
 
             if now - self.blink_timer >= 150:
@@ -244,7 +247,6 @@ class Animator:
                     now
                     + random.randint(2000, 5000)
                 )
-
 
     # ==================================================
     # SOBRANCELHAS

@@ -1,0 +1,482 @@
+running develop
+Removing /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot-face.egg-link (link to .)
+running egg_info
+writing ../../build/robot_face/robot_face.egg-info/PKG-INFO
+writing dependency_links to ../../build/robot_face/robot_face.egg-info/dependency_links.txt
+writing entry points to ../../build/robot_face/robot_face.egg-info/entry_points.txt
+writing requirements to ../../build/robot_face/robot_face.egg-info/requires.txt
+writing top-level names to ../../build/robot_face/robot_face.egg-info/top_level.txt
+reading manifest file '../../build/robot_face/robot_face.egg-info/SOURCES.txt'
+writing manifest file '../../build/robot_face/robot_face.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face
+copying robot_face/face_node.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face
+copying robot_face/animator.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face
+copying robot_face/face_state.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face
+copying robot_face/renderer_rasp.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face
+copying robot_face/test_renderer.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face
+copying robot_face/expression_manager.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face
+copying robot_face/test_manager.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face
+copying robot_face/__init__.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face
+copying robot_face/renderer.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face
+copying robot_face/asset_manager.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face
+copying robot_face/test_renderer_rasp.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face
+copying robot_face/test_assets.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face
+copying robot_face/layout.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face
+copying robot_face/expressions.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face
+/usr/lib/python3/dist-packages/setuptools/command/build_py.py:212: _Warning: Package 'robot_face.assets.eyebrows.left' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'robot_face.assets.eyebrows.left' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'robot_face.assets.eyebrows.left' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'robot_face.assets.eyebrows.left' to be distributed and are
+        already explicitly excluding 'robot_face.assets.eyebrows.left' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+/usr/lib/python3/dist-packages/setuptools/command/build_py.py:212: _Warning: Package 'robot_face.assets.eyebrows.right' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'robot_face.assets.eyebrows.right' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'robot_face.assets.eyebrows.right' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'robot_face.assets.eyebrows.right' to be distributed and are
+        already explicitly excluding 'robot_face.assets.eyebrows.right' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+/usr/lib/python3/dist-packages/setuptools/command/build_py.py:212: _Warning: Package 'robot_face.assets.eyes.left' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'robot_face.assets.eyes.left' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'robot_face.assets.eyes.left' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'robot_face.assets.eyes.left' to be distributed and are
+        already explicitly excluding 'robot_face.assets.eyes.left' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+/usr/lib/python3/dist-packages/setuptools/command/build_py.py:212: _Warning: Package 'robot_face.assets.eyes.right' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'robot_face.assets.eyes.right' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'robot_face.assets.eyes.right' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'robot_face.assets.eyes.right' to be distributed and are
+        already explicitly excluding 'robot_face.assets.eyes.right' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+/usr/lib/python3/dist-packages/setuptools/command/build_py.py:212: _Warning: Package 'robot_face.assets.face' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'robot_face.assets.face' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'robot_face.assets.face' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'robot_face.assets.face' to be distributed and are
+        already explicitly excluding 'robot_face.assets.face' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+/usr/lib/python3/dist-packages/setuptools/command/build_py.py:212: _Warning: Package 'robot_face.assets.mouth.emotions' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'robot_face.assets.mouth.emotions' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'robot_face.assets.mouth.emotions' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'robot_face.assets.mouth.emotions' to be distributed and are
+        already explicitly excluding 'robot_face.assets.mouth.emotions' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+/usr/lib/python3/dist-packages/setuptools/command/build_py.py:212: _Warning: Package 'robot_face.assets.mouth.visemes' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'robot_face.assets.mouth.visemes' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'robot_face.assets.mouth.visemes' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'robot_face.assets.mouth.visemes' to be distributed and are
+        already explicitly excluding 'robot_face.assets.mouth.visemes' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+/usr/lib/python3/dist-packages/setuptools/command/build_py.py:212: _Warning: Package 'robot_face.config' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'robot_face.config' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'robot_face.config' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'robot_face.config' to be distributed and are
+        already explicitly excluding 'robot_face.config' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+copying robot_face/py.typed -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face
+creating /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/left
+copying robot_face/assets/eyebrows/left/angry.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/left
+copying robot_face/assets/eyebrows/left/normal.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/left
+copying robot_face/assets/eyebrows/left/sad.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/left
+copying robot_face/assets/eyebrows/left/serious.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/left
+creating /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/right
+copying robot_face/assets/eyebrows/right/angry.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/right
+copying robot_face/assets/eyebrows/right/normal.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/right
+copying robot_face/assets/eyebrows/right/sad.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/right
+copying robot_face/assets/eyebrows/right/serious.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/right
+creating /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/left
+copying robot_face/assets/eyes/left/blink.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/left
+copying robot_face/assets/eyes/left/normal.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/left
+copying robot_face/assets/eyes/left/normal2.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/left
+copying robot_face/assets/eyes/left/normal3.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/left
+copying robot_face/assets/eyes/left/sleepy.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/left
+copying robot_face/assets/eyes/left/sleepy3.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/left
+creating /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/right
+copying robot_face/assets/eyes/right/blink.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/right
+copying robot_face/assets/eyes/right/normal.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/right
+copying robot_face/assets/eyes/right/normal2.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/right
+copying robot_face/assets/eyes/right/normal3.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/right
+copying robot_face/assets/eyes/right/sleepy.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/right
+copying robot_face/assets/eyes/right/sleepy3.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/right
+creating /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/face
+copying robot_face/assets/face/base.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/face
+creating /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/emotions
+copying robot_face/assets/mouth/emotions/angry.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/emotions
+copying robot_face/assets/mouth/emotions/happy.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/emotions
+copying robot_face/assets/mouth/emotions/hmf.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/emotions
+copying robot_face/assets/mouth/emotions/nhe.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/emotions
+copying robot_face/assets/mouth/emotions/normal.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/emotions
+copying robot_face/assets/mouth/emotions/sad.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/emotions
+creating /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/visemes
+copying robot_face/assets/mouth/visemes/A.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/visemes
+copying robot_face/assets/mouth/visemes/E.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/visemes
+copying robot_face/assets/mouth/visemes/I.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/visemes
+copying robot_face/assets/mouth/visemes/O.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/visemes
+copying robot_face/assets/mouth/visemes/U.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/visemes
+creating /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/config
+copying robot_face/config/expressions.yaml -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/config
+running install
+running install_lib
+creating /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/py.typed -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/face_node.py -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/animator.py -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face
+creating /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/config
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/config/expressions.yaml -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/config
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/face_state.py -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/renderer_rasp.py -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/test_renderer.py -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/expression_manager.py -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/test_manager.py -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/__init__.py -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face
+creating /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets
+creating /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyebrows
+creating /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyebrows/left
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/left/normal.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyebrows/left
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/left/sad.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyebrows/left
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/left/serious.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyebrows/left
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/left/angry.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyebrows/left
+creating /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyebrows/right
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/right/normal.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyebrows/right
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/right/sad.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyebrows/right
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/right/serious.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyebrows/right
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/right/angry.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyebrows/right
+creating /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyes
+creating /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyes/left
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/left/sleepy3.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyes/left
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/left/normal3.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyes/left
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/left/normal.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyes/left
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/left/normal2.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyes/left
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/left/sleepy.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyes/left
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/left/blink.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyes/left
+creating /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyes/right
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/right/sleepy3.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyes/right
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/right/normal3.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyes/right
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/right/normal.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyes/right
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/right/normal2.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyes/right
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/right/sleepy.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyes/right
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/right/blink.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/eyes/right
+creating /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/mouth
+creating /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/mouth/visemes
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/visemes/O.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/mouth/visemes
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/visemes/A.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/mouth/visemes
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/visemes/I.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/mouth/visemes
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/visemes/E.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/mouth/visemes
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/visemes/U.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/mouth/visemes
+creating /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/mouth/emotions
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/emotions/happy.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/mouth/emotions
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/emotions/normal.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/mouth/emotions
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/emotions/sad.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/mouth/emotions
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/emotions/angry.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/mouth/emotions
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/emotions/nhe.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/mouth/emotions
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/emotions/hmf.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/mouth/emotions
+creating /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/face
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/face/base.png -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/assets/face
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/renderer.py -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/asset_manager.py -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/test_renderer_rasp.py -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/test_assets.py -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/layout.py -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face
+copying /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/expressions.py -> /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face
+byte-compiling /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/face_node.py to face_node.cpython-314.pyc
+byte-compiling /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/animator.py to animator.cpython-314.pyc
+byte-compiling /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/face_state.py to face_state.cpython-314.pyc
+byte-compiling /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/renderer_rasp.py to renderer_rasp.cpython-314.pyc
+byte-compiling /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/test_renderer.py to test_renderer.cpython-314.pyc
+byte-compiling /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/expression_manager.py to expression_manager.cpython-314.pyc
+byte-compiling /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/test_manager.py to test_manager.cpython-314.pyc
+byte-compiling /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/__init__.py to __init__.cpython-314.pyc
+byte-compiling /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/renderer.py to renderer.cpython-314.pyc
+byte-compiling /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/asset_manager.py to asset_manager.cpython-314.pyc
+byte-compiling /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/test_renderer_rasp.py to test_renderer_rasp.cpython-314.pyc
+byte-compiling /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/test_assets.py to test_assets.cpython-314.pyc
+byte-compiling /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/layout.py to layout.cpython-314.pyc
+byte-compiling /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face/expressions.py to expressions.cpython-314.pyc
+running install_data
+copying resource/robot_face -> /home/mayumi/robot_ws/install/robot_face/share/ament_index/resource_index/packages
+copying package.xml -> /home/mayumi/robot_ws/install/robot_face/share/robot_face
+running install_egg_info
+Copying ../../build/robot_face/robot_face.egg-info to /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face-0.0.0-py3.14.egg-info
+running install_scripts
+Installing face_node script to /home/mayumi/robot_ws/install/robot_face/lib/robot_face
+writing list of installed files to '/home/mayumi/robot_ws/build/robot_face/install.log'

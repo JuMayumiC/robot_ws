@@ -1,0 +1,2 @@
+[console_scripts]
+face_node = robot_face.face_node:main

@@ -1,0 +1,42 @@
+[-1796910040554732032.000s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'list', '--paths', 'src/robot_face', '--verbose']
+[-1796910040554732032.000s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='list', build_base='build', ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=['/home/mayumi/robot_ws/src/robot_face', '/home/mayumi/robot_ws/--verbose'], packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], topological_order=False, names_only=False, paths_only=False, topological_graph=False, topological_graph_dot=False, topological_graph_density=False, topological_graph_legend=False, topological_graph_dot_cluster=False, topological_graph_dot_include_skipped=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x70f70c75f240>, verb_extension=<colcon_package_information.verb.list.ListVerb object at 0x70f70c766f90>, main=<bound method ListVerb.main of <colcon_package_information.verb.list.ListVerb object at 0x70f70c766f90>>)
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_discovery:PathPackageDiscovery.discover(['/home/mayumi/robot_ws/src/robot_face', '/home/mayumi/robot_ws/--verbose'])
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/src/robot_face) by extensions ['ignore', 'ignore_ament_install']
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/src/robot_face) by extension 'ignore'
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/src/robot_face) by extension 'ignore_ament_install'
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/src/robot_face) by extensions ['colcon_pkg']
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/src/robot_face) by extension 'colcon_pkg'
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/src/robot_face) by extensions ['colcon_meta']
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/src/robot_face) by extension 'colcon_meta'
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/src/robot_face) by extensions ['ros']
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/src/robot_face) by extension 'ros'
+[-1796910040554732032.000s] DEBUG:colcon.colcon_core.package_identification:Failed to parse potential ROS package manifest in'/home/mayumi/robot_ws/src/robot_face': Error(s) in package '/home/mayumi/robot_ws/src/robot_face/package.xml':
+The manifest contains invalid XML:
+XML or text declaration not at start of entity: line 2, column 0
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/src/robot_face) by extensions ['cmake', 'python']
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/src/robot_face) by extension 'cmake'
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/src/robot_face) by extension 'python'
+[-1796910040554732032.000s] DEBUG:colcon.colcon_core.package_identification:Python package in '/home/mayumi/robot_ws/src/robot_face' passes arguments to the setup() function which requires a different identification extension than 'python'
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/src/robot_face) by extensions ['python_setup_py']
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/src/robot_face) by extension 'python_setup_py'
+[-1796910040554732032.000s] DEBUG:colcon.colcon_core.package_identification:Package '/home/mayumi/robot_ws/src/robot_face' with type 'python' and name 'robot_face'
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/--verbose) by extensions ['ignore', 'ignore_ament_install']
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/--verbose) by extension 'ignore'
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/--verbose) by extension 'ignore_ament_install'
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/--verbose) by extensions ['colcon_pkg']
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/--verbose) by extension 'colcon_pkg'
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/--verbose) by extensions ['colcon_meta']
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/--verbose) by extension 'colcon_meta'
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/--verbose) by extensions ['ros']
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/--verbose) by extension 'ros'
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/--verbose) by extensions ['cmake', 'python']
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/--verbose) by extension 'cmake'
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/--verbose) by extension 'python'
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/--verbose) by extensions ['python_setup_py']
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_identification:_identify(/home/mayumi/robot_ws/--verbose) by extension 'python_setup_py'
+[-1796910040554732032.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults

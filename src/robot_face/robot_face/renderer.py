@@ -1,9 +1,9 @@
 
 import pygame
 
-from asset_manager import AssetManager
-from layout import Layout
-from face_state import FaceState
+from .asset_manager import AssetManager
+from .layout import Layout
+from .face_state import FaceState
 
 
 class Renderer:

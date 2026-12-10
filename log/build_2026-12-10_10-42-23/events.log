@@ -1,0 +1,422 @@
+[0.000000] (-) TimerEvent: {}
+[0.001097] (robot_face) JobQueued: {'identifier': 'robot_face', 'dependencies': OrderedDict()}
+[0.001206] (robot_face) JobStarted: {'identifier': 'robot_face'}
+[0.099754] (-) TimerEvent: {}
+[0.200172] (-) TimerEvent: {}
+[0.300610] (-) TimerEvent: {}
+[0.401092] (-) TimerEvent: {}
+[0.501807] (-) TimerEvent: {}
+[0.603810] (-) TimerEvent: {}
+[0.704278] (-) TimerEvent: {}
+[0.804607] (-) TimerEvent: {}
+[0.904955] (-) TimerEvent: {}
+[1.005303] (-) TimerEvent: {}
+[1.067811] (robot_face) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/robot_face', 'build', '--build-base', '/home/mayumi/robot_ws/build/robot_face/build', 'install', '--record', '/home/mayumi/robot_ws/build/robot_face/install.log', '--install-scripts', '$base/lib/robot_face', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/mayumi/robot_ws/src/robot_face', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'mayumi', 'XDG_SESSION_TYPE': 'wayland', 'PTYXIS_VERSION': '50.1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/mayumi', 'OLDPWD': '/home/mayumi/robot_ws', 'DESKTOP_SESSION': 'ubuntu', 'IM_CONFIG_ENTRY': 'profile', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '3273', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '3334', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1002/bus,guid=c76b10aad5c10327ebb170496b1a7df8', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '5512', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/mayumi/robot_ws/install', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'mayumi', 'MANAGERPIDFDID': '8556', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1002.slice/user@1002.service/session.slice/dbus.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'mayumi', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FLATPAK_TTY_PROGRESS': '1', 'PATH': '/opt/ros/lyrical/bin:/home/mayumi/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'INVOCATION_ID': '0e23f86d6e6548c6be417b8fd00c68a3', 'XDG_MENU_PREFIX': 'gnome-', 'PTYXIS_PROFILE': 'b9aa8f2d07d710b09d955e3d6a68012c', 'GNOME_SETUP_DISPLAY': 'unix:/tmp/.X11-unix/X1', 'XDG_RUNTIME_DIR': '/run/user/1002', 'DISPLAY': ':0', 'LANG': 'pt_BR.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1002/.mutter-Xwaylandauth.2NLQZ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'SSH_AUTH_SOCK': '/run/user/1002/gcr/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/lyrical', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1002/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/mayumi/robot_ws/build/robot_face', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1002/bus,guid=c76b10aad5c10327ebb170496b1a7df8', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_SESSION_EXTRA_DEVICE_ACCESS': 'render:accel', 'PYTHONPATH': '/home/mayumi/robot_ws/build/robot_face/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages:/home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages:/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'COLCON': '1', 'QT_IM_MODULES': 'wayland;ibus', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '8400', 'CMAKE_PREFIX_PATH': '/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor'}), 'shell': False}
+[1.105446] (-) TimerEvent: {}
+[1.205852] (-) TimerEvent: {}
+[1.306205] (-) TimerEvent: {}
+[1.406579] (-) TimerEvent: {}
+[1.439117] (robot_face) StdoutLine: {'line': b'running egg_info\n'}
+[1.463827] (robot_face) StdoutLine: {'line': b'writing ../../build/robot_face/robot_face.egg-info/PKG-INFO\n'}
+[1.464654] (robot_face) StdoutLine: {'line': b'writing dependency_links to ../../build/robot_face/robot_face.egg-info/dependency_links.txt\n'}
+[1.464975] (robot_face) StdoutLine: {'line': b'writing entry points to ../../build/robot_face/robot_face.egg-info/entry_points.txt\n'}
+[1.465367] (robot_face) StdoutLine: {'line': b'writing requirements to ../../build/robot_face/robot_face.egg-info/requires.txt\n'}
+[1.465656] (robot_face) StdoutLine: {'line': b'writing top-level names to ../../build/robot_face/robot_face.egg-info/top_level.txt\n'}
+[1.506708] (-) TimerEvent: {}
+[1.519299] (robot_face) StdoutLine: {'line': b"reading manifest file '../../build/robot_face/robot_face.egg-info/SOURCES.txt'\n"}
+[1.521459] (robot_face) StdoutLine: {'line': b"writing manifest file '../../build/robot_face/robot_face.egg-info/SOURCES.txt'\n"}
+[1.521809] (robot_face) StdoutLine: {'line': b'running build\n'}
+[1.522045] (robot_face) StdoutLine: {'line': b'running build_py\n'}
+[1.522255] (robot_face) StdoutLine: {'line': b'copying robot_face/face_node.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face\n'}
+[1.522580] (robot_face) StdoutLine: {'line': b'copying robot_face/animator.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face\n'}
+[1.522883] (robot_face) StdoutLine: {'line': b'copying robot_face/face_state.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face\n'}
+[1.523137] (robot_face) StdoutLine: {'line': b'copying robot_face/renderer_rasp.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face\n'}
+[1.523382] (robot_face) StdoutLine: {'line': b'copying robot_face/test_renderer.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face\n'}
+[1.523638] (robot_face) StdoutLine: {'line': b'copying robot_face/expression_manager.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face\n'}
+[1.523884] (robot_face) StdoutLine: {'line': b'copying robot_face/test_manager.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face\n'}
+[1.524148] (robot_face) StdoutLine: {'line': b'copying robot_face/__init__.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face\n'}
+[1.524346] (robot_face) StdoutLine: {'line': b'copying robot_face/renderer.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face\n'}
+[1.524614] (robot_face) StdoutLine: {'line': b'copying robot_face/asset_manager.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face\n'}
+[1.524896] (robot_face) StdoutLine: {'line': b'copying robot_face/test_renderer_rasp.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face\n'}
+[1.525147] (robot_face) StdoutLine: {'line': b'copying robot_face/test_assets.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face\n'}
+[1.525397] (robot_face) StdoutLine: {'line': b'copying robot_face/layout.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face\n'}
+[1.525652] (robot_face) StdoutLine: {'line': b'copying robot_face/expressions.py -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face\n'}
+[1.526555] (robot_face) StderrLine: {'line': b"/usr/lib/python3/dist-packages/setuptools/command/build_py.py:212: _Warning: Package 'robot_face.assets.eyebrows.left' is absent from the `packages` configuration.\n"}
+[1.526955] (robot_face) StderrLine: {'line': b'!!\n'}
+[1.527265] (robot_face) StderrLine: {'line': b'\n'}
+[1.527418] (robot_face) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.528207] (robot_face) StderrLine: {'line': b'        ############################\n'}
+[1.528373] (robot_face) StderrLine: {'line': b'        # Package would be ignored #\n'}
+[1.528729] (robot_face) StderrLine: {'line': b'        ############################\n'}
+[1.528870] (robot_face) StderrLine: {'line': b"        Python recognizes 'robot_face.assets.eyebrows.left' as an importable package[^1],\n"}
+[1.529019] (robot_face) StderrLine: {'line': b"        but it is absent from setuptools' `packages` configuration.\n"}
+[1.529158] (robot_face) StderrLine: {'line': b'\n'}
+[1.529312] (robot_face) StderrLine: {'line': b'        This leads to an ambiguous overall configuration. If you want to distribute this\n'}
+[1.529526] (robot_face) StderrLine: {'line': b"        package, please make sure that 'robot_face.assets.eyebrows.left' is explicitly added\n"}
+[1.529682] (robot_face) StderrLine: {'line': b'        to the `packages` configuration field.\n'}
+[1.529843] (robot_face) StderrLine: {'line': b'\n'}
+[1.529998] (robot_face) StderrLine: {'line': b"        Alternatively, you can also rely on setuptools' discovery methods\n"}
+[1.530158] (robot_face) StderrLine: {'line': b'        (for example by using `find_namespace_packages(...)`/`find_namespace:`\n'}
+[1.530318] (robot_face) StderrLine: {'line': b'        instead of `find_packages(...)`/`find:`).\n'}
+[1.530463] (robot_face) StderrLine: {'line': b'\n'}
+[1.530666] (robot_face) StderrLine: {'line': b'        You can read more about "package discovery" on setuptools documentation page:\n'}
+[1.530832] (robot_face) StderrLine: {'line': b'\n'}
+[1.530993] (robot_face) StderrLine: {'line': b'        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html\n'}
+[1.531139] (robot_face) StderrLine: {'line': b'\n'}
+[1.531305] (robot_face) StderrLine: {'line': b"        If you don't want 'robot_face.assets.eyebrows.left' to be distributed and are\n"}
+[1.531457] (robot_face) StderrLine: {'line': b"        already explicitly excluding 'robot_face.assets.eyebrows.left' via\n"}
+[1.531630] (robot_face) StderrLine: {'line': b'        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,\n'}
+[1.531901] (robot_face) StderrLine: {'line': b'        you can try to use `exclude_package_data`, or `include-package-data=False` in\n'}
+[1.532059] (robot_face) StderrLine: {'line': b'        combination with a more fine grained `package-data` configuration.\n'}
+[1.532275] (robot_face) StderrLine: {'line': b'\n'}
+[1.532422] (robot_face) StderrLine: {'line': b'        You can read more about "package data files" on setuptools documentation page:\n'}
+[1.532576] (robot_face) StderrLine: {'line': b'\n'}
+[1.532770] (robot_face) StderrLine: {'line': b'        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html\n'}
+[1.532927] (robot_face) StderrLine: {'line': b'\n'}
+[1.533086] (robot_face) StderrLine: {'line': b'\n'}
+[1.533230] (robot_face) StderrLine: {'line': b'        [^1]: For Python, any directory (with suitable naming) can be imported,\n'}
+[1.533398] (robot_face) StderrLine: {'line': b'              even if it does not contain any `.py` files.\n'}
+[1.533552] (robot_face) StderrLine: {'line': b'              On the other hand, currently there is no concept of package data\n'}
+[1.533713] (robot_face) StderrLine: {'line': b'              directory, all directories are treated like packages.\n'}
+[1.533863] (robot_face) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.534013] (robot_face) StderrLine: {'line': b'\n'}
+[1.534168] (robot_face) StderrLine: {'line': b'!!\n'}
+[1.534320] (robot_face) StderrLine: {'line': b'  check.warn(importable)\n'}
+[1.534513] (robot_face) StderrLine: {'line': b"/usr/lib/python3/dist-packages/setuptools/command/build_py.py:212: _Warning: Package 'robot_face.assets.eyebrows.right' is absent from the `packages` configuration.\n"}
+[1.534845] (robot_face) StderrLine: {'line': b'!!\n'}
+[1.534986] (robot_face) StderrLine: {'line': b'\n'}
+[1.535154] (robot_face) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.535303] (robot_face) StderrLine: {'line': b'        ############################\n'}
+[1.535462] (robot_face) StderrLine: {'line': b'        # Package would be ignored #\n'}
+[1.535615] (robot_face) StderrLine: {'line': b'        ############################\n'}
+[1.535795] (robot_face) StderrLine: {'line': b"        Python recognizes 'robot_face.assets.eyebrows.right' as an importable package[^1],\n"}
+[1.535946] (robot_face) StderrLine: {'line': b"        but it is absent from setuptools' `packages` configuration.\n"}
+[1.536109] (robot_face) StderrLine: {'line': b'\n'}
+[1.536249] (robot_face) StderrLine: {'line': b'        This leads to an ambiguous overall configuration. If you want to distribute this\n'}
+[1.536407] (robot_face) StderrLine: {'line': b"        package, please make sure that 'robot_face.assets.eyebrows.right' is explicitly added\n"}
+[1.536553] (robot_face) StderrLine: {'line': b'        to the `packages` configuration field.\n'}
+[1.536817] (robot_face) StderrLine: {'line': b'\n'}
+[1.536970] (robot_face) StderrLine: {'line': b"        Alternatively, you can also rely on setuptools' discovery methods\n"}
+[1.537126] (robot_face) StderrLine: {'line': b'        (for example by using `find_namespace_packages(...)`/`find_namespace:`\n'}
+[1.537282] (robot_face) StderrLine: {'line': b'        instead of `find_packages(...)`/`find:`).\n'}
+[1.537444] (robot_face) StderrLine: {'line': b'\n'}
+[1.537595] (robot_face) StderrLine: {'line': b'        You can read more about "package discovery" on setuptools documentation page:\n'}
+[1.537769] (robot_face) StderrLine: {'line': b'\n'}
+[1.537920] (robot_face) StderrLine: {'line': b'        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html\n'}
+[1.538073] (robot_face) StderrLine: {'line': b'\n'}
+[1.538237] (robot_face) StderrLine: {'line': b"        If you don't want 'robot_face.assets.eyebrows.right' to be distributed and are\n"}
+[1.538395] (robot_face) StderrLine: {'line': b"        already explicitly excluding 'robot_face.assets.eyebrows.right' via\n"}
+[1.538550] (robot_face) StderrLine: {'line': b'        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,\n'}
+[1.538722] (robot_face) StderrLine: {'line': b'        you can try to use `exclude_package_data`, or `include-package-data=False` in\n'}
+[1.538953] (robot_face) StderrLine: {'line': b'        combination with a more fine grained `package-data` configuration.\n'}
+[1.539098] (robot_face) StderrLine: {'line': b'\n'}
+[1.539246] (robot_face) StderrLine: {'line': b'        You can read more about "package data files" on setuptools documentation page:\n'}
+[1.539392] (robot_face) StderrLine: {'line': b'\n'}
+[1.539540] (robot_face) StderrLine: {'line': b'        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html\n'}
+[1.539701] (robot_face) StderrLine: {'line': b'\n'}
+[1.539852] (robot_face) StderrLine: {'line': b'\n'}
+[1.539994] (robot_face) StderrLine: {'line': b'        [^1]: For Python, any directory (with suitable naming) can be imported,\n'}
+[1.540144] (robot_face) StderrLine: {'line': b'              even if it does not contain any `.py` files.\n'}
+[1.540288] (robot_face) StderrLine: {'line': b'              On the other hand, currently there is no concept of package data\n'}
+[1.540448] (robot_face) StderrLine: {'line': b'              directory, all directories are treated like packages.\n'}
+[1.540594] (robot_face) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.540857] (robot_face) StderrLine: {'line': b'\n'}
+[1.541006] (robot_face) StderrLine: {'line': b'!!\n'}
+[1.541176] (robot_face) StderrLine: {'line': b'  check.warn(importable)\n'}
+[1.541341] (robot_face) StderrLine: {'line': b"/usr/lib/python3/dist-packages/setuptools/command/build_py.py:212: _Warning: Package 'robot_face.assets.eyes.left' is absent from the `packages` configuration.\n"}
+[1.541483] (robot_face) StderrLine: {'line': b'!!\n'}
+[1.541629] (robot_face) StderrLine: {'line': b'\n'}
+[1.541787] (robot_face) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.541927] (robot_face) StderrLine: {'line': b'        ############################\n'}
+[1.542064] (robot_face) StderrLine: {'line': b'        # Package would be ignored #\n'}
+[1.542252] (robot_face) StderrLine: {'line': b'        ############################\n'}
+[1.542387] (robot_face) StderrLine: {'line': b"        Python recognizes 'robot_face.assets.eyes.left' as an importable package[^1],\n"}
+[1.542519] (robot_face) StderrLine: {'line': b"        but it is absent from setuptools' `packages` configuration.\n"}
+[1.542663] (robot_face) StderrLine: {'line': b'\n'}
+[1.542815] (robot_face) StderrLine: {'line': b'        This leads to an ambiguous overall configuration. If you want to distribute this\n'}
+[1.542958] (robot_face) StderrLine: {'line': b"        package, please make sure that 'robot_face.assets.eyes.left' is explicitly added\n"}
+[1.543091] (robot_face) StderrLine: {'line': b'        to the `packages` configuration field.\n'}
+[1.543227] (robot_face) StderrLine: {'line': b'\n'}
+[1.543363] (robot_face) StderrLine: {'line': b"        Alternatively, you can also rely on setuptools' discovery methods\n"}
+[1.543510] (robot_face) StderrLine: {'line': b'        (for example by using `find_namespace_packages(...)`/`find_namespace:`\n'}
+[1.543643] (robot_face) StderrLine: {'line': b'        instead of `find_packages(...)`/`find:`).\n'}
+[1.543786] (robot_face) StderrLine: {'line': b'\n'}
+[1.543914] (robot_face) StderrLine: {'line': b'        You can read more about "package discovery" on setuptools documentation page:\n'}
+[1.544055] (robot_face) StderrLine: {'line': b'\n'}
+[1.544186] (robot_face) StderrLine: {'line': b'        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html\n'}
+[1.544312] (robot_face) StderrLine: {'line': b'\n'}
+[1.544444] (robot_face) StderrLine: {'line': b"        If you don't want 'robot_face.assets.eyes.left' to be distributed and are\n"}
+[1.544582] (robot_face) StderrLine: {'line': b"        already explicitly excluding 'robot_face.assets.eyes.left' via\n"}
+[1.544728] (robot_face) StderrLine: {'line': b'        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,\n'}
+[1.544865] (robot_face) StderrLine: {'line': b'        you can try to use `exclude_package_data`, or `include-package-data=False` in\n'}
+[1.544999] (robot_face) StderrLine: {'line': b'        combination with a more fine grained `package-data` configuration.\n'}
+[1.545134] (robot_face) StderrLine: {'line': b'\n'}
+[1.545269] (robot_face) StderrLine: {'line': b'        You can read more about "package data files" on setuptools documentation page:\n'}
+[1.545397] (robot_face) StderrLine: {'line': b'\n'}
+[1.545526] (robot_face) StderrLine: {'line': b'        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html\n'}
+[1.545660] (robot_face) StderrLine: {'line': b'\n'}
+[1.545800] (robot_face) StderrLine: {'line': b'\n'}
+[1.545948] (robot_face) StderrLine: {'line': b'        [^1]: For Python, any directory (with suitable naming) can be imported,\n'}
+[1.546084] (robot_face) StderrLine: {'line': b'              even if it does not contain any `.py` files.\n'}
+[1.546217] (robot_face) StderrLine: {'line': b'              On the other hand, currently there is no concept of package data\n'}
+[1.546348] (robot_face) StderrLine: {'line': b'              directory, all directories are treated like packages.\n'}
+[1.546488] (robot_face) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.546621] (robot_face) StderrLine: {'line': b'\n'}
+[1.546776] (robot_face) StderrLine: {'line': b'!!\n'}
+[1.546905] (robot_face) StderrLine: {'line': b'  check.warn(importable)\n'}
+[1.547035] (robot_face) StderrLine: {'line': b"/usr/lib/python3/dist-packages/setuptools/command/build_py.py:212: _Warning: Package 'robot_face.assets.eyes.right' is absent from the `packages` configuration.\n"}
+[1.547167] (robot_face) StderrLine: {'line': b'!!\n'}
+[1.547307] (robot_face) StderrLine: {'line': b'\n'}
+[1.547431] (robot_face) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.547564] (robot_face) StderrLine: {'line': b'        ############################\n'}
+[1.547714] (robot_face) StderrLine: {'line': b'        # Package would be ignored #\n'}
+[1.547846] (robot_face) StderrLine: {'line': b'        ############################\n'}
+[1.547979] (robot_face) StderrLine: {'line': b"        Python recognizes 'robot_face.assets.eyes.right' as an importable package[^1],\n"}
+[1.548137] (robot_face) StderrLine: {'line': b"        but it is absent from setuptools' `packages` configuration.\n"}
+[1.548269] (robot_face) StderrLine: {'line': b'\n'}
+[1.548399] (robot_face) StderrLine: {'line': b'        This leads to an ambiguous overall configuration. If you want to distribute this\n'}
+[1.548528] (robot_face) StderrLine: {'line': b"        package, please make sure that 'robot_face.assets.eyes.right' is explicitly added\n"}
+[1.548655] (robot_face) StderrLine: {'line': b'        to the `packages` configuration field.\n'}
+[1.548796] (robot_face) StderrLine: {'line': b'\n'}
+[1.548941] (robot_face) StderrLine: {'line': b"        Alternatively, you can also rely on setuptools' discovery methods\n"}
+[1.549084] (robot_face) StderrLine: {'line': b'        (for example by using `find_namespace_packages(...)`/`find_namespace:`\n'}
+[1.549214] (robot_face) StderrLine: {'line': b'        instead of `find_packages(...)`/`find:`).\n'}
+[1.549346] (robot_face) StderrLine: {'line': b'\n'}
+[1.549481] (robot_face) StderrLine: {'line': b'        You can read more about "package discovery" on setuptools documentation page:\n'}
+[1.549610] (robot_face) StderrLine: {'line': b'\n'}
+[1.549760] (robot_face) StderrLine: {'line': b'        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html\n'}
+[1.549888] (robot_face) StderrLine: {'line': b'\n'}
+[1.550017] (robot_face) StderrLine: {'line': b"        If you don't want 'robot_face.assets.eyes.right' to be distributed and are\n"}
+[1.550141] (robot_face) StderrLine: {'line': b"        already explicitly excluding 'robot_face.assets.eyes.right' via\n"}
+[1.550278] (robot_face) StderrLine: {'line': b'        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,\n'}
+[1.550449] (robot_face) StderrLine: {'line': b'        you can try to use `exclude_package_data`, or `include-package-data=False` in\n'}
+[1.550603] (robot_face) StderrLine: {'line': b'        combination with a more fine grained `package-data` configuration.\n'}
+[1.550782] (robot_face) StderrLine: {'line': b'\n'}
+[1.550937] (robot_face) StderrLine: {'line': b'        You can read more about "package data files" on setuptools documentation page:\n'}
+[1.551134] (robot_face) StderrLine: {'line': b'\n'}
+[1.551297] (robot_face) StderrLine: {'line': b'        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html\n'}
+[1.551455] (robot_face) StderrLine: {'line': b'\n'}
+[1.551611] (robot_face) StderrLine: {'line': b'\n'}
+[1.551784] (robot_face) StderrLine: {'line': b'        [^1]: For Python, any directory (with suitable naming) can be imported,\n'}
+[1.551949] (robot_face) StderrLine: {'line': b'              even if it does not contain any `.py` files.\n'}
+[1.552097] (robot_face) StderrLine: {'line': b'              On the other hand, currently there is no concept of package data\n'}
+[1.552240] (robot_face) StderrLine: {'line': b'              directory, all directories are treated like packages.\n'}
+[1.552410] (robot_face) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.552566] (robot_face) StderrLine: {'line': b'\n'}
+[1.552733] (robot_face) StderrLine: {'line': b'!!\n'}
+[1.552898] (robot_face) StderrLine: {'line': b'  check.warn(importable)\n'}
+[1.553057] (robot_face) StderrLine: {'line': b"/usr/lib/python3/dist-packages/setuptools/command/build_py.py:212: _Warning: Package 'robot_face.assets.face' is absent from the `packages` configuration.\n"}
+[1.553227] (robot_face) StderrLine: {'line': b'!!\n'}
+[1.553383] (robot_face) StderrLine: {'line': b'\n'}
+[1.553542] (robot_face) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.553704] (robot_face) StderrLine: {'line': b'        ############################\n'}
+[1.553850] (robot_face) StderrLine: {'line': b'        # Package would be ignored #\n'}
+[1.554010] (robot_face) StderrLine: {'line': b'        ############################\n'}
+[1.554160] (robot_face) StderrLine: {'line': b"        Python recognizes 'robot_face.assets.face' as an importable package[^1],\n"}
+[1.554310] (robot_face) StderrLine: {'line': b"        but it is absent from setuptools' `packages` configuration.\n"}
+[1.554490] (robot_face) StderrLine: {'line': b'\n'}
+[1.554639] (robot_face) StderrLine: {'line': b'        This leads to an ambiguous overall configuration. If you want to distribute this\n'}
+[1.554805] (robot_face) StderrLine: {'line': b"        package, please make sure that 'robot_face.assets.face' is explicitly added\n"}
+[1.554956] (robot_face) StderrLine: {'line': b'        to the `packages` configuration field.\n'}
+[1.555105] (robot_face) StderrLine: {'line': b'\n'}
+[1.555253] (robot_face) StderrLine: {'line': b"        Alternatively, you can also rely on setuptools' discovery methods\n"}
+[1.555411] (robot_face) StderrLine: {'line': b'        (for example by using `find_namespace_packages(...)`/`find_namespace:`\n'}
+[1.555563] (robot_face) StderrLine: {'line': b'        instead of `find_packages(...)`/`find:`).\n'}
+[1.555738] (robot_face) StderrLine: {'line': b'\n'}
+[1.555886] (robot_face) StderrLine: {'line': b'        You can read more about "package discovery" on setuptools documentation page:\n'}
+[1.556030] (robot_face) StderrLine: {'line': b'\n'}
+[1.556172] (robot_face) StderrLine: {'line': b'        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html\n'}
+[1.556327] (robot_face) StderrLine: {'line': b'\n'}
+[1.556478] (robot_face) StderrLine: {'line': b"        If you don't want 'robot_face.assets.face' to be distributed and are\n"}
+[1.556623] (robot_face) StderrLine: {'line': b"        already explicitly excluding 'robot_face.assets.face' via\n"}
+[1.556780] (robot_face) StderrLine: {'line': b'        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,\n'}
+[1.556947] (robot_face) StderrLine: {'line': b'        you can try to use `exclude_package_data`, or `include-package-data=False` in\n'}
+[1.557095] (robot_face) StderrLine: {'line': b'        combination with a more fine grained `package-data` configuration.\n'}
+[1.557240] (robot_face) StderrLine: {'line': b'\n'}
+[1.557381] (robot_face) StderrLine: {'line': b'        You can read more about "package data files" on setuptools documentation page:\n'}
+[1.557526] (robot_face) StderrLine: {'line': b'\n'}
+[1.557700] (robot_face) StderrLine: {'line': b'        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html\n'}
+[1.557844] (robot_face) StderrLine: {'line': b'\n'}
+[1.557995] (robot_face) StderrLine: {'line': b'\n'}
+[1.558140] (robot_face) StderrLine: {'line': b'        [^1]: For Python, any directory (with suitable naming) can be imported,\n'}
+[1.558285] (robot_face) StderrLine: {'line': b'              even if it does not contain any `.py` files.\n'}
+[1.558434] (robot_face) StderrLine: {'line': b'              On the other hand, currently there is no concept of package data\n'}
+[1.558589] (robot_face) StderrLine: {'line': b'              directory, all directories are treated like packages.\n'}
+[1.558756] (robot_face) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.558912] (robot_face) StderrLine: {'line': b'\n'}
+[1.559066] (robot_face) StderrLine: {'line': b'!!\n'}
+[1.559215] (robot_face) StderrLine: {'line': b'  check.warn(importable)\n'}
+[1.559376] (robot_face) StderrLine: {'line': b"/usr/lib/python3/dist-packages/setuptools/command/build_py.py:212: _Warning: Package 'robot_face.assets.mouth.emotions' is absent from the `packages` configuration.\n"}
+[1.559525] (robot_face) StderrLine: {'line': b'!!\n'}
+[1.559686] (robot_face) StderrLine: {'line': b'\n'}
+[1.559843] (robot_face) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.559992] (robot_face) StderrLine: {'line': b'        ############################\n'}
+[1.560153] (robot_face) StderrLine: {'line': b'        # Package would be ignored #\n'}
+[1.560303] (robot_face) StderrLine: {'line': b'        ############################\n'}
+[1.560460] (robot_face) StderrLine: {'line': b"        Python recognizes 'robot_face.assets.mouth.emotions' as an importable package[^1],\n"}
+[1.560612] (robot_face) StderrLine: {'line': b"        but it is absent from setuptools' `packages` configuration.\n"}
+[1.560768] (robot_face) StderrLine: {'line': b'\n'}
+[1.560914] (robot_face) StderrLine: {'line': b'        This leads to an ambiguous overall configuration. If you want to distribute this\n'}
+[1.561068] (robot_face) StderrLine: {'line': b"        package, please make sure that 'robot_face.assets.mouth.emotions' is explicitly added\n"}
+[1.561213] (robot_face) StderrLine: {'line': b'        to the `packages` configuration field.\n'}
+[1.561358] (robot_face) StderrLine: {'line': b'\n'}
+[1.561510] (robot_face) StderrLine: {'line': b"        Alternatively, you can also rely on setuptools' discovery methods\n"}
+[1.561682] (robot_face) StderrLine: {'line': b'        (for example by using `find_namespace_packages(...)`/`find_namespace:`\n'}
+[1.561837] (robot_face) StderrLine: {'line': b'        instead of `find_packages(...)`/`find:`).\n'}
+[1.561987] (robot_face) StderrLine: {'line': b'\n'}
+[1.562150] (robot_face) StderrLine: {'line': b'        You can read more about "package discovery" on setuptools documentation page:\n'}
+[1.562313] (robot_face) StderrLine: {'line': b'\n'}
+[1.562469] (robot_face) StderrLine: {'line': b'        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html\n'}
+[1.562610] (robot_face) StderrLine: {'line': b'\n'}
+[1.562765] (robot_face) StderrLine: {'line': b"        If you don't want 'robot_face.assets.mouth.emotions' to be distributed and are\n"}
+[1.562906] (robot_face) StderrLine: {'line': b"        already explicitly excluding 'robot_face.assets.mouth.emotions' via\n"}
+[1.563061] (robot_face) StderrLine: {'line': b'        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,\n'}
+[1.563211] (robot_face) StderrLine: {'line': b'        you can try to use `exclude_package_data`, or `include-package-data=False` in\n'}
+[1.563356] (robot_face) StderrLine: {'line': b'        combination with a more fine grained `package-data` configuration.\n'}
+[1.563504] (robot_face) StderrLine: {'line': b'\n'}
+[1.563649] (robot_face) StderrLine: {'line': b'        You can read more about "package data files" on setuptools documentation page:\n'}
+[1.563825] (robot_face) StderrLine: {'line': b'\n'}
+[1.563971] (robot_face) StderrLine: {'line': b'        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html\n'}
+[1.564109] (robot_face) StderrLine: {'line': b'\n'}
+[1.564270] (robot_face) StderrLine: {'line': b'\n'}
+[1.564416] (robot_face) StderrLine: {'line': b'        [^1]: For Python, any directory (with suitable naming) can be imported,\n'}
+[1.564572] (robot_face) StderrLine: {'line': b'              even if it does not contain any `.py` files.\n'}
+[1.564732] (robot_face) StderrLine: {'line': b'              On the other hand, currently there is no concept of package data\n'}
+[1.564918] (robot_face) StderrLine: {'line': b'              directory, all directories are treated like packages.\n'}
+[1.565085] (robot_face) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.565236] (robot_face) StderrLine: {'line': b'\n'}
+[1.565413] (robot_face) StderrLine: {'line': b'!!\n'}
+[1.565583] (robot_face) StderrLine: {'line': b'  check.warn(importable)\n'}
+[1.565742] (robot_face) StderrLine: {'line': b"/usr/lib/python3/dist-packages/setuptools/command/build_py.py:212: _Warning: Package 'robot_face.assets.mouth.visemes' is absent from the `packages` configuration.\n"}
+[1.565892] (robot_face) StderrLine: {'line': b'!!\n'}
+[1.566040] (robot_face) StderrLine: {'line': b'\n'}
+[1.566184] (robot_face) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.566335] (robot_face) StderrLine: {'line': b'        ############################\n'}
+[1.566483] (robot_face) StderrLine: {'line': b'        # Package would be ignored #\n'}
+[1.566631] (robot_face) StderrLine: {'line': b'        ############################\n'}
+[1.566793] (robot_face) StderrLine: {'line': b"        Python recognizes 'robot_face.assets.mouth.visemes' as an importable package[^1],\n"}
+[1.566933] (robot_face) StderrLine: {'line': b"        but it is absent from setuptools' `packages` configuration.\n"}
+[1.567088] (robot_face) StderrLine: {'line': b'\n'}
+[1.567242] (robot_face) StderrLine: {'line': b'        This leads to an ambiguous overall configuration. If you want to distribute this\n'}
+[1.567390] (robot_face) StderrLine: {'line': b"        package, please make sure that 'robot_face.assets.mouth.visemes' is explicitly added\n"}
+[1.567537] (robot_face) StderrLine: {'line': b'        to the `packages` configuration field.\n'}
+[1.567704] (robot_face) StderrLine: {'line': b'\n'}
+[1.567858] (robot_face) StderrLine: {'line': b"        Alternatively, you can also rely on setuptools' discovery methods\n"}
+[1.568002] (robot_face) StderrLine: {'line': b'        (for example by using `find_namespace_packages(...)`/`find_namespace:`\n'}
+[1.568150] (robot_face) StderrLine: {'line': b'        instead of `find_packages(...)`/`find:`).\n'}
+[1.568300] (robot_face) StderrLine: {'line': b'\n'}
+[1.568448] (robot_face) StderrLine: {'line': b'        You can read more about "package discovery" on setuptools documentation page:\n'}
+[1.568591] (robot_face) StderrLine: {'line': b'\n'}
+[1.568752] (robot_face) StderrLine: {'line': b'        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html\n'}
+[1.568910] (robot_face) StderrLine: {'line': b'\n'}
+[1.569080] (robot_face) StderrLine: {'line': b"        If you don't want 'robot_face.assets.mouth.visemes' to be distributed and are\n"}
+[1.569244] (robot_face) StderrLine: {'line': b"        already explicitly excluding 'robot_face.assets.mouth.visemes' via\n"}
+[1.569388] (robot_face) StderrLine: {'line': b'        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,\n'}
+[1.569539] (robot_face) StderrLine: {'line': b'        you can try to use `exclude_package_data`, or `include-package-data=False` in\n'}
+[1.569711] (robot_face) StderrLine: {'line': b'        combination with a more fine grained `package-data` configuration.\n'}
+[1.569854] (robot_face) StderrLine: {'line': b'\n'}
+[1.570001] (robot_face) StderrLine: {'line': b'        You can read more about "package data files" on setuptools documentation page:\n'}
+[1.570149] (robot_face) StderrLine: {'line': b'\n'}
+[1.570300] (robot_face) StderrLine: {'line': b'        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html\n'}
+[1.570455] (robot_face) StderrLine: {'line': b'\n'}
+[1.570603] (robot_face) StderrLine: {'line': b'\n'}
+[1.570759] (robot_face) StderrLine: {'line': b'        [^1]: For Python, any directory (with suitable naming) can be imported,\n'}
+[1.570910] (robot_face) StderrLine: {'line': b'              even if it does not contain any `.py` files.\n'}
+[1.571050] (robot_face) StderrLine: {'line': b'              On the other hand, currently there is no concept of package data\n'}
+[1.571225] (robot_face) StderrLine: {'line': b'              directory, all directories are treated like packages.\n'}
+[1.571374] (robot_face) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.571532] (robot_face) StderrLine: {'line': b'\n'}
+[1.571705] (robot_face) StderrLine: {'line': b'!!\n'}
+[1.571848] (robot_face) StderrLine: {'line': b'  check.warn(importable)\n'}
+[1.572014] (robot_face) StderrLine: {'line': b"/usr/lib/python3/dist-packages/setuptools/command/build_py.py:212: _Warning: Package 'robot_face.config' is absent from the `packages` configuration.\n"}
+[1.572162] (robot_face) StderrLine: {'line': b'!!\n'}
+[1.572316] (robot_face) StderrLine: {'line': b'\n'}
+[1.572460] (robot_face) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.572600] (robot_face) StderrLine: {'line': b'        ############################\n'}
+[1.572768] (robot_face) StderrLine: {'line': b'        # Package would be ignored #\n'}
+[1.572926] (robot_face) StderrLine: {'line': b'        ############################\n'}
+[1.573077] (robot_face) StderrLine: {'line': b"        Python recognizes 'robot_face.config' as an importable package[^1],\n"}
+[1.573245] (robot_face) StderrLine: {'line': b"        but it is absent from setuptools' `packages` configuration.\n"}
+[1.573403] (robot_face) StderrLine: {'line': b'\n'}
+[1.573552] (robot_face) StderrLine: {'line': b'        This leads to an ambiguous overall configuration. If you want to distribute this\n'}
+[1.573703] (robot_face) StderrLine: {'line': b"        package, please make sure that 'robot_face.config' is explicitly added\n"}
+[1.573815] (robot_face) StderrLine: {'line': b'        to the `packages` configuration field.\n'}
+[1.573910] (robot_face) StderrLine: {'line': b'\n'}
+[1.574005] (robot_face) StderrLine: {'line': b"        Alternatively, you can also rely on setuptools' discovery methods\n"}
+[1.574099] (robot_face) StderrLine: {'line': b'        (for example by using `find_namespace_packages(...)`/`find_namespace:`\n'}
+[1.574193] (robot_face) StderrLine: {'line': b'        instead of `find_packages(...)`/`find:`).\n'}
+[1.574286] (robot_face) StderrLine: {'line': b'\n'}
+[1.574380] (robot_face) StderrLine: {'line': b'        You can read more about "package discovery" on setuptools documentation page:\n'}
+[1.574474] (robot_face) StderrLine: {'line': b'\n'}
+[1.574569] (robot_face) StderrLine: {'line': b'        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html\n'}
+[1.574667] (robot_face) StderrLine: {'line': b'\n'}
+[1.574788] (robot_face) StderrLine: {'line': b"        If you don't want 'robot_face.config' to be distributed and are\n"}
+[1.574891] (robot_face) StderrLine: {'line': b"        already explicitly excluding 'robot_face.config' via\n"}
+[1.574985] (robot_face) StderrLine: {'line': b'        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,\n'}
+[1.575079] (robot_face) StderrLine: {'line': b'        you can try to use `exclude_package_data`, or `include-package-data=False` in\n'}
+[1.575172] (robot_face) StderrLine: {'line': b'        combination with a more fine grained `package-data` configuration.\n'}
+[1.575268] (robot_face) StderrLine: {'line': b'\n'}
+[1.575361] (robot_face) StderrLine: {'line': b'        You can read more about "package data files" on setuptools documentation page:\n'}
+[1.575455] (robot_face) StderrLine: {'line': b'\n'}
+[1.575556] (robot_face) StderrLine: {'line': b'        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html\n'}
+[1.575650] (robot_face) StderrLine: {'line': b'\n'}
+[1.575760] (robot_face) StderrLine: {'line': b'\n'}
+[1.575853] (robot_face) StderrLine: {'line': b'        [^1]: For Python, any directory (with suitable naming) can be imported,\n'}
+[1.575947] (robot_face) StderrLine: {'line': b'              even if it does not contain any `.py` files.\n'}
+[1.576048] (robot_face) StderrLine: {'line': b'              On the other hand, currently there is no concept of package data\n'}
+[1.576143] (robot_face) StderrLine: {'line': b'              directory, all directories are treated like packages.\n'}
+[1.576236] (robot_face) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.576331] (robot_face) StderrLine: {'line': b'\n'}
+[1.576425] (robot_face) StderrLine: {'line': b'!!\n'}
+[1.576519] (robot_face) StderrLine: {'line': b'  check.warn(importable)\n'}
+[1.576617] (robot_face) StdoutLine: {'line': b'copying robot_face/py.typed -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face\n'}
+[1.576736] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/eyebrows/left/angry.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/left\n'}
+[1.576837] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/eyebrows/left/normal.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/left\n'}
+[1.576939] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/eyebrows/left/sad.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/left\n'}
+[1.577037] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/eyebrows/left/serious.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/left\n'}
+[1.577135] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/eyebrows/right/angry.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/right\n'}
+[1.577231] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/eyebrows/right/normal.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/right\n'}
+[1.577324] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/eyebrows/right/sad.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/right\n'}
+[1.577420] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/eyebrows/right/serious.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyebrows/right\n'}
+[1.577516] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/eyes/left/blink.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/left\n'}
+[1.577613] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/eyes/left/normal.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/left\n'}
+[1.577728] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/eyes/left/normal2.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/left\n'}
+[1.577826] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/eyes/left/normal3.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/left\n'}
+[1.577945] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/eyes/left/sleepy.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/left\n'}
+[1.578043] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/eyes/left/sleepy3.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/left\n'}
+[1.578152] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/eyes/right/blink.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/right\n'}
+[1.578256] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/eyes/right/normal.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/right\n'}
+[1.578369] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/eyes/right/normal2.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/right\n'}
+[1.578465] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/eyes/right/normal3.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/right\n'}
+[1.578562] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/eyes/right/sleepy.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/right\n'}
+[1.578658] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/eyes/right/sleepy3.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/eyes/right\n'}
+[1.578770] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/face/base.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/face\n'}
+[1.578866] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/mouth/emotions/angry.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/emotions\n'}
+[1.578958] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/mouth/emotions/happy.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/emotions\n'}
+[1.579054] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/mouth/emotions/hmf.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/emotions\n'}
+[1.579149] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/mouth/emotions/nhe.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/emotions\n'}
+[1.579245] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/mouth/emotions/normal.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/emotions\n'}
+[1.579341] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/mouth/emotions/sad.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/emotions\n'}
+[1.579438] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/mouth/visemes/A.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/visemes\n'}
+[1.579531] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/mouth/visemes/E.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/visemes\n'}
+[1.579630] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/mouth/visemes/I.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/visemes\n'}
+[1.579749] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/mouth/visemes/O.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/visemes\n'}
+[1.579843] (robot_face) StdoutLine: {'line': b'copying robot_face/assets/mouth/visemes/U.png -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/assets/mouth/visemes\n'}
+[1.579938] (robot_face) StdoutLine: {'line': b'copying robot_face/config/expressions.yaml -> /home/mayumi/robot_ws/build/robot_face/build/lib/robot_face/config\n'}
+[1.580038] (robot_face) StdoutLine: {'line': b'running install\n'}
+[1.580134] (robot_face) StdoutLine: {'line': b'running install_lib\n'}
+[1.591897] (robot_face) StdoutLine: {'line': b'running install_data\n'}
+[1.592259] (robot_face) StdoutLine: {'line': b'copying resource/robot_face -> /home/mayumi/robot_ws/install/robot_face/share/ament_index/resource_index/packages\n'}
+[1.592536] (robot_face) StdoutLine: {'line': b'copying package.xml -> /home/mayumi/robot_ws/install/robot_face/share/robot_face\n'}
+[1.592714] (robot_face) StdoutLine: {'line': b'running install_egg_info\n'}
+[1.606810] (-) TimerEvent: {}
+[1.618241] (robot_face) StdoutLine: {'line': b"removing '/home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face-0.0.0-py3.14.egg-info' (and everything under it)\n"}
+[1.618629] (robot_face) StdoutLine: {'line': b'Copying ../../build/robot_face/robot_face.egg-info to /home/mayumi/robot_ws/install/robot_face/lib/python3.14/site-packages/robot_face-0.0.0-py3.14.egg-info\n'}
+[1.619810] (robot_face) StdoutLine: {'line': b'running install_scripts\n'}
+[1.706962] (-) TimerEvent: {}
+[1.748518] (robot_face) StdoutLine: {'line': b'Installing face_node script to /home/mayumi/robot_ws/install/robot_face/lib/robot_face\n'}
+[1.749214] (robot_face) StdoutLine: {'line': b"writing list of installed files to '/home/mayumi/robot_ws/build/robot_face/install.log'\n"}
+[1.802173] (robot_face) CommandEnded: {'returncode': 0}
+[1.807329] (-) TimerEvent: {}
+[1.836209] (robot_face) JobEnded: {'identifier': 'robot_face', 'rc': 0}
+[1.838877] (-) EventReactorShutdown: {}
