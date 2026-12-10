@@ -25,10 +25,10 @@ class Layout:
     EYE_WIDTH = 1386
     EYE_HEIGHT = 756
 
-    LEFT_EYE_X = 0
+    LEFT_EYE_X = -30
     LEFT_EYE_Y = -30
 
-    RIGHT_EYE_X = 0
+    RIGHT_EYE_X = 30
     RIGHT_EYE_Y = -30
 
     # =====================

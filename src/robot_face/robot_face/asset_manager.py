@@ -42,6 +42,10 @@ class AssetManager:
             for image in folder.glob("*.png"):
 
                 self.eyes[side][image.stem] = pygame.image.load(str(image))
+           
+            #muda o arquivo do olho
+            self.eyes[side]["normal"] = self.eyes[side]["normal3"]
+            self.eyes[side]["sleepy"] = self.eyes[side]["sleepy3"]
 
 
         # ---------- EYEBROWS ----------
