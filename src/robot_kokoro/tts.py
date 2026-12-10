@@ -45,7 +45,7 @@ class KokoroTTS:
     def _parse_text(self, text):
 
         pattern = re.compile(
-            r"(\[(?:neutra|alegre|triste|surpresa|curiosa)\]"
+            r"(\[(?:neutra|alegre|triste|surpresa|curiosa|raiva)\]"
             r"|\n\s*\n+)",
             flags=re.IGNORECASE
         )
@@ -68,7 +68,7 @@ class KokoroTTS:
                 continue
 
             emotion_match = re.fullmatch(
-                r"\[(neutra|alegre|triste|surpresa|curiosa)\]",
+                r"\[(neutra|alegre|triste|surpresa|curiosa|raiva)\]",
                 part,
                 flags=re.IGNORECASE
             )

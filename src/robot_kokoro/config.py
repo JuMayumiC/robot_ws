@@ -20,6 +20,7 @@ VOICE_PROFILES = {
     "triste": {"speed": 0.88},
     "surpresa": {"speed": 1.12},
     "curiosa": {"speed": 0.96},
+    "raiva": {"speed": 1.04},
 }
 
 # Pausas e divisão do texto

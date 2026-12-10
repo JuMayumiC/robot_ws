@@ -46,6 +46,7 @@ SPEECH_EXPRESSIONS = {
     "triste": ("sad", SAD),
     "surpresa": ("happy", HAPPY),
     "curiosa": ("normal", NORMAL),
+    "raiva": ("angry", ANGRY),
 }
 
 
@@ -316,6 +317,7 @@ class FaceNode(Node):
             "happy": HAPPY,
             "sad": SAD,
             "angry": ANGRY,
+            "raiva": ("angry", ANGRY),
         }
 
         if expression == "sleep":
