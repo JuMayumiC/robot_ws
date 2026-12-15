@@ -45,7 +45,7 @@ cd ~/robot_ws
 Carregue o ambiente ROS 2:
 
 ```bash
-source /opt/ros/lyrical/setup.bash
+source ~/ros2_lyrical/install/setup.bash
 ```
 
 Compile o pacote `robot_face`:
@@ -71,7 +71,7 @@ Para executar o sistema, utilize quatro terminais.
 Carregue os ambientes:
 
 ```bash
-source /opt/ros/lyrical/setup.bash
+source ~/ros2_lyrical/install/setup.bash
 source ~/robot_ws/install/setup.bash
 ```
 
@@ -88,7 +88,7 @@ Esse nó é responsável pela interface facial, animações e integração com o
 Carregue os ambientes:
 
 ```bash
-source /opt/ros/lyrical/setup.bash
+source ~/ros2_lyrical/install/setup.bash
 source ~/robot_ws/install/setup.bash
 ```
 
@@ -105,7 +105,7 @@ Esse comando permite acompanhar as informações de execução e os estados da n
 Carregue os ambientes:
 
 ```bash
-source /opt/ros/lyrical/setup.bash
+source ~/ros2_lyrical/install/setup.bash
 source ~/robot_ws/install/setup.bash
 ```
 
