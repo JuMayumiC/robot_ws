@@ -1,0 +1,14 @@
+[alegre]
+Uma tartaruga decidiu participar de uma corrida pela primeira vez.
+
+[triste]
+Ao olhar os outros animais correndo tão rápido, ficou desanimada.
+
+[curiosa]
+Mas percebeu que cada um tinha seu próprio ritmo.
+
+[alegre]
+Ela continuou caminhando, sem desistir, até alcançar a linha de chegada!
+
+[surpresa]
+E descobriu que o mais importante era ter tentado!

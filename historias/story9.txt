@@ -1,0 +1,14 @@
+[curiosa]
+Certa manhã, um esquilo percebeu que todas as árvores da floresta estavam brilhando.
+
+[surpresa]
+Pequenas luzes dançavam entre as folhas!
+
+[triste]
+Ele ficou preocupado quando as luzes começaram a desaparecer.
+
+[curiosa]
+Seguindo um brilho distante, encontrou um vaga-lume perdido.
+
+[alegre]
+Ao ajudá-lo a voltar para casa, todas as luzes da floresta voltaram a brilhar!
