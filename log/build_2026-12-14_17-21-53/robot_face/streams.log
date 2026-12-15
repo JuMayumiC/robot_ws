@@ -1,0 +1,17 @@
+[3.131s] Invoking command in '/home/mayumi/robot_ws/build/robot_face': PYTHONPATH=/home/mayumi/robot_ws/build/robot_face/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mayumi/robot_ws/install/robot_face/lib/python3.13/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mayumi/robot_ws/build/robot_face/build --no-deps symlink_data
+[4.316s] running develop
+[5.565s] running egg_info
+[5.647s] writing robot_face.egg-info/PKG-INFO
+[5.655s] writing dependency_links to robot_face.egg-info/dependency_links.txt
+[5.657s] writing entry points to robot_face.egg-info/entry_points.txt
+[5.661s] writing requirements to robot_face.egg-info/requires.txt
+[5.662s] writing top-level names to robot_face.egg-info/top_level.txt
+[5.837s] reading manifest file 'robot_face.egg-info/SOURCES.txt'
+[5.851s] writing manifest file 'robot_face.egg-info/SOURCES.txt'
+[5.936s] running build_ext
+[5.937s] Creating /home/mayumi/robot_ws/install/robot_face/lib/python3.13/site-packages/robot-face.egg-link (link to .)
+[5.942s] Installing face_node script to /home/mayumi/robot_ws/install/robot_face/lib/robot_face
+[5.943s] 
+[5.943s] Installed /home/mayumi/robot_ws/build/robot_face
+[5.944s] running symlink_data
+[6.122s] Invoked command in '/home/mayumi/robot_ws/build/robot_face' returned '0': PYTHONPATH=/home/mayumi/robot_ws/build/robot_face/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mayumi/robot_ws/install/robot_face/lib/python3.13/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mayumi/robot_ws/build/robot_face/build --no-deps symlink_data
