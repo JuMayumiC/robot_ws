@@ -5,8 +5,8 @@ class Layout:
     # RESOLUÇÃO DA JANELA
     # =====================
 
-    SCREEN_WIDTH = 1280
-    SCREEN_HEIGHT = 720
+    SCREEN_WIDTH = 1920
+    SCREEN_HEIGHT = 1080
 
     # =====================
     # BASE DO ROSTO
@@ -15,15 +15,15 @@ class Layout:
     FACE_X = 0
     FACE_Y = 0
 
-    FACE_WIDTH = 1280
-    FACE_HEIGHT = 720
+    FACE_WIDTH = 1920
+    FACE_HEIGHT = 1080
 
     # =====================
     # OLHOS
     # =====================
 
-    EYE_WIDTH = 1280
-    EYE_HEIGHT = 720
+    EYE_WIDTH = 1920
+    EYE_HEIGHT = 1080
 
     LEFT_EYE_X = -30
     LEFT_EYE_Y = -30
@@ -35,8 +35,8 @@ class Layout:
     # SOBRANCELHAS
     # =====================
 
-    EYEBROW_WIDTH = 1280
-    EYEBROW_HEIGHT = 720
+    EYEBROW_WIDTH = 1920
+    EYEBROW_HEIGHT = 1080
 
     LEFT_EYEBROW_X = 0
     LEFT_EYEBROW_Y = -40
@@ -48,8 +48,8 @@ class Layout:
     # BOCA - EXPRESSÕES
     # =====================
 
-    MOUTH_WIDTH = 1280
-    MOUTH_HEIGHT = 720
+    MOUTH_WIDTH = 1920
+    MOUTH_HEIGHT = 1080
 
     MOUTH_X = 0
     MOUTH_Y = -10
@@ -58,8 +58,8 @@ class Layout:
     # BOCA - VISEMAS
     # =====================
 
-    VISEME_WIDTH = 1280
-    VISEME_HEIGHT = 720
+    VISEME_WIDTH = 1920
+    VISEME_HEIGHT = 1080
 
     VISEME_X = 0
     VISEME_Y = -10
